@@ -1,0 +1,310 @@
+{
+  "checks": {
+    "notebooks_parse": true,
+    "extracted_modules_parse": true,
+    "main_code_hashes_match": true
+  },
+  "shared_library_sha256": "0d792943491ff710614916540029090c2d680b9f9ed6ace115786c208bbbb967",
+  "modules": [
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_core.py",
+      "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
+    },
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_extract.py",
+      "sha256": "11ded74982e08f4e5118fadfb72fbf8f40352c4cba1af0bc4457e8699a638d6f"
+    },
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_eval.py",
+      "sha256": "1e869f4d67cdf3b45a4732509646036d413b7274f87a5ab409c9d5d855c7a303"
+    },
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_io.py",
+      "sha256": "2994004cb6090329ee1c7db57fe1bf4911317f3da4bc73e2611664fb83864590"
+    },
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_confirm.py",
+      "sha256": "a46df6e2fe3fcb823c2bb307b20cb7feb290ddf9a431ebdedfcf1c037615d9b7"
+    },
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_confirm2.py",
+      "sha256": "a35dab49def0af79f476f7308c10ca0d5ef5120a5817e684f9f1914a90874d61"
+    },
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_v13.py",
+      "sha256": "13943f570d12bc9b4634ab8194634ae7900d45ca18256cd9461e4cbe515ca287"
+    },
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_step7.py",
+      "sha256": "6181c3d582ae619fc8c55aeb01723a95b43444c2b19645408ff21bd92aa74cd3"
+    },
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_step8.py",
+      "sha256": "3f756af1c9c99faf8cd08e0357befcbe1ab56fc38c495355feb79d96a73bcb27"
+    },
+    {
+      "notebook": "notebooks/component_analysis.ipynb",
+      "module": "archive/component_analysis/adaplus_post.py",
+      "sha256": "d0b0d7bf385bd0ed28780e45208163882ba50cd6e471027a023e881f9d374cdc"
+    },
+    {
+      "notebook": "notebooks/development/step1.ipynb",
+      "module": "archive/step1/adaplus_core.py",
+      "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
+    },
+    {
+      "notebook": "notebooks/development/step1.ipynb",
+      "module": "archive/step1/adaplus_extract.py",
+      "sha256": "11ded74982e08f4e5118fadfb72fbf8f40352c4cba1af0bc4457e8699a638d6f"
+    },
+    {
+      "notebook": "notebooks/development/step1.ipynb",
+      "module": "archive/step1/adaplus_eval.py",
+      "sha256": "1e869f4d67cdf3b45a4732509646036d413b7274f87a5ab409c9d5d855c7a303"
+    },
+    {
+      "notebook": "notebooks/development/step1.ipynb",
+      "module": "archive/step1/adaplus_io.py",
+      "sha256": "2994004cb6090329ee1c7db57fe1bf4911317f3da4bc73e2611664fb83864590"
+    },
+    {
+      "notebook": "notebooks/development/step2.ipynb",
+      "module": "archive/step2/adaplus_core.py",
+      "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
+    },
+    {
+      "notebook": "notebooks/development/step2.ipynb",
+      "module": "archive/step2/adaplus_extract.py",
+      "sha256": "11ded74982e08f4e5118fadfb72fbf8f40352c4cba1af0bc4457e8699a638d6f"
+    },
+    {
+      "notebook": "notebooks/development/step2.ipynb",
+      "module": "archive/step2/adaplus_eval.py",
+      "sha256": "1e869f4d67cdf3b45a4732509646036d413b7274f87a5ab409c9d5d855c7a303"
+    },
+    {
+      "notebook": "notebooks/development/step2.ipynb",
+      "module": "archive/step2/adaplus_io.py",
+      "sha256": "2994004cb6090329ee1c7db57fe1bf4911317f3da4bc73e2611664fb83864590"
+    },
+    {
+      "notebook": "notebooks/development/step3.ipynb",
+      "module": "archive/step3/adaplus_core.py",
+      "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
+    },
+    {
+      "notebook": "notebooks/development/step3.ipynb",
+      "module": "archive/step3/adaplus_extract.py",
+      "sha256": "11ded74982e08f4e5118fadfb72fbf8f40352c4cba1af0bc4457e8699a638d6f"
+    },
+    {
+      "notebook": "notebooks/development/step3.ipynb",
+      "module": "archive/step3/adaplus_eval.py",
+      "sha256": "1e869f4d67cdf3b45a4732509646036d413b7274f87a5ab409c9d5d855c7a303"
+    },
+    {
+      "notebook": "notebooks/development/step3.ipynb",
+      "module": "archive/step3/adaplus_io.py",
+      "sha256": "2994004cb6090329ee1c7db57fe1bf4911317f3da4bc73e2611664fb83864590"
+    },
+    {
+      "notebook": "notebooks/development/step3.ipynb",
+      "module": "archive/step3/adaplus_confirm.py",
+      "sha256": "a46df6e2fe3fcb823c2bb307b20cb7feb290ddf9a431ebdedfcf1c037615d9b7"
+    },
+    {
+      "notebook": "notebooks/development/step4.ipynb",
+      "module": "archive/step4/adaplus_core.py",
+      "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
+    },
+    {
+      "notebook": "notebooks/development/step4.ipynb",
+      "module": "archive/step4/adaplus_extract.py",
+      "sha256": "11ded74982e08f4e5118fadfb72fbf8f40352c4cba1af0bc4457e8699a638d6f"
+    },
+    {
+      "notebook": "notebooks/development/step4.ipynb",
+      "module": "archive/step4/adaplus_eval.py",
+      "sha256": "1e869f4d67cdf3b45a4732509646036d413b7274f87a5ab409c9d5d855c7a303"
+    },
+    {
+      "notebook": "notebooks/development/step4.ipynb",
+      "module": "archive/step4/adaplus_io.py",
+      "sha256": "2994004cb6090329ee1c7db57fe1bf4911317f3da4bc73e2611664fb83864590"
+    },
+    {
+      "notebook": "notebooks/development/step4.ipynb",
+      "module": "archive/step4/adaplus_confirm.py",
+      "sha256": "a46df6e2fe3fcb823c2bb307b20cb7feb290ddf9a431ebdedfcf1c037615d9b7"
+    },
+    {
+      "notebook": "notebooks/development/step4.ipynb",
+      "module": "archive/step4/adaplus_v10.py",
+      "sha256": "8321c6bf8d6c4d727c9bcca40a29b67c78a1272ab5d3abbf1b2386d7c82916ea"
+    },
+    {
+      "notebook": "notebooks/development/step5.ipynb",
+      "module": "archive/step5/adaplus_core.py",
+      "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
+    },
+    {
+      "notebook": "notebooks/development/step5.ipynb",
+      "module": "archive/step5/adaplus_extract.py",
+      "sha256": "11ded74982e08f4e5118fadfb72fbf8f40352c4cba1af0bc4457e8699a638d6f"
+    },
+    {
+      "notebook": "notebooks/development/step5.ipynb",
+      "module": "archive/step5/adaplus_eval.py",
+      "sha256": "1e869f4d67cdf3b45a4732509646036d413b7274f87a5ab409c9d5d855c7a303"
+    },
+    {
+      "notebook": "notebooks/development/step5.ipynb",
+      "module": "archive/step5/adaplus_io.py",
+      "sha256": "2994004cb6090329ee1c7db57fe1bf4911317f3da4bc73e2611664fb83864590"
+    },
+    {
+      "notebook": "notebooks/development/step5.ipynb",
+      "module": "archive/step5/adaplus_confirm.py",
+      "sha256": "a46df6e2fe3fcb823c2bb307b20cb7feb290ddf9a431ebdedfcf1c037615d9b7"
+    },
+    {
+      "notebook": "notebooks/development/step5.ipynb",
+      "module": "archive/step5/adaplus_v10.py",
+      "sha256": "8321c6bf8d6c4d727c9bcca40a29b67c78a1272ab5d3abbf1b2386d7c82916ea"
+    },
+    {
+      "notebook": "notebooks/development/step6.ipynb",
+      "module": "archive/step6/adaplus_core.py",
+      "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
+    },
+    {
+      "notebook": "notebooks/development/step6.ipynb",
+      "module": "archive/step6/adaplus_extract.py",
+      "sha256": "11ded74982e08f4e5118fadfb72fbf8f40352c4cba1af0bc4457e8699a638d6f"
+    },
+    {
+      "notebook": "notebooks/development/step6.ipynb",
+      "module": "archive/step6/adaplus_eval.py",
+      "sha256": "1e869f4d67cdf3b45a4732509646036d413b7274f87a5ab409c9d5d855c7a303"
+    },
+    {
+      "notebook": "notebooks/development/step6.ipynb",
+      "module": "archive/step6/adaplus_io.py",
+      "sha256": "2994004cb6090329ee1c7db57fe1bf4911317f3da4bc73e2611664fb83864590"
+    },
+    {
+      "notebook": "notebooks/development/step6.ipynb",
+      "module": "archive/step6/adaplus_confirm.py",
+      "sha256": "a46df6e2fe3fcb823c2bb307b20cb7feb290ddf9a431ebdedfcf1c037615d9b7"
+    },
+    {
+      "notebook": "notebooks/development/step6.ipynb",
+      "module": "archive/step6/adaplus_confirm2.py",
+      "sha256": "a35dab49def0af79f476f7308c10ca0d5ef5120a5817e684f9f1914a90874d61"
+    },
+    {
+      "notebook": "notebooks/development/step6.ipynb",
+      "module": "archive/step6/adaplus_v13.py",
+      "sha256": "13943f570d12bc9b4634ab8194634ae7900d45ca18256cd9461e4cbe515ca287"
+    },
+    {
+      "notebook": "notebooks/study1.ipynb",
+      "module": "archive/study1/adaplus_core.py",
+      "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
+    },
+    {
+      "notebook": "notebooks/study1.ipynb",
+      "module": "archive/study1/adaplus_extract.py",
+      "sha256": "11ded74982e08f4e5118fadfb72fbf8f40352c4cba1af0bc4457e8699a638d6f"
+    },
+    {
+      "notebook": "notebooks/study1.ipynb",
+      "module": "archive/study1/adaplus_eval.py",
+      "sha256": "1e869f4d67cdf3b45a4732509646036d413b7274f87a5ab409c9d5d855c7a303"
+    },
+    {
+      "notebook": "notebooks/study1.ipynb",
+      "module": "archive/study1/adaplus_io.py",
+      "sha256": "2994004cb6090329ee1c7db57fe1bf4911317f3da4bc73e2611664fb83864590"
+    },
+    {
+      "notebook": "notebooks/study1.ipynb",
+      "module": "archive/study1/adaplus_confirm.py",
+      "sha256": "a46df6e2fe3fcb823c2bb307b20cb7feb290ddf9a431ebdedfcf1c037615d9b7"
+    },
+    {
+      "notebook": "notebooks/study1.ipynb",
+      "module": "archive/study1/adaplus_confirm2.py",
+      "sha256": "a35dab49def0af79f476f7308c10ca0d5ef5120a5817e684f9f1914a90874d61"
+    },
+    {
+      "notebook": "notebooks/study1.ipynb",
+      "module": "archive/study1/adaplus_v13.py",
+      "sha256": "13943f570d12bc9b4634ab8194634ae7900d45ca18256cd9461e4cbe515ca287"
+    },
+    {
+      "notebook": "notebooks/study1.ipynb",
+      "module": "archive/study1/adaplus_step7.py",
+      "sha256": "6181c3d582ae619fc8c55aeb01723a95b43444c2b19645408ff21bd92aa74cd3"
+    },
+    {
+      "notebook": "notebooks/study2.ipynb",
+      "module": "archive/study2/adaplus_core.py",
+      "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
+    },
+    {
+      "notebook": "notebooks/study2.ipynb",
+      "module": "archive/study2/adaplus_extract.py",
+      "sha256": "11ded74982e08f4e5118fadfb72fbf8f40352c4cba1af0bc4457e8699a638d6f"
+    },
+    {
+      "notebook": "notebooks/study2.ipynb",
+      "module": "archive/study2/adaplus_eval.py",
+      "sha256": "1e869f4d67cdf3b45a4732509646036d413b7274f87a5ab409c9d5d855c7a303"
+    },
+    {
+      "notebook": "notebooks/study2.ipynb",
+      "module": "archive/study2/adaplus_io.py",
+      "sha256": "2994004cb6090329ee1c7db57fe1bf4911317f3da4bc73e2611664fb83864590"
+    },
+    {
+      "notebook": "notebooks/study2.ipynb",
+      "module": "archive/study2/adaplus_confirm.py",
+      "sha256": "a46df6e2fe3fcb823c2bb307b20cb7feb290ddf9a431ebdedfcf1c037615d9b7"
+    },
+    {
+      "notebook": "notebooks/study2.ipynb",
+      "module": "archive/study2/adaplus_confirm2.py",
+      "sha256": "a35dab49def0af79f476f7308c10ca0d5ef5120a5817e684f9f1914a90874d61"
+    },
+    {
+      "notebook": "notebooks/study2.ipynb",
+      "module": "archive/study2/adaplus_v13.py",
+      "sha256": "13943f570d12bc9b4634ab8194634ae7900d45ca18256cd9461e4cbe515ca287"
+    },
+    {
+      "notebook": "notebooks/study2.ipynb",
+      "module": "archive/study2/adaplus_step7.py",
+      "sha256": "6181c3d582ae619fc8c55aeb01723a95b43444c2b19645408ff21bd92aa74cd3"
+    },
+    {
+      "notebook": "notebooks/study2.ipynb",
+      "module": "archive/study2/adaplus_step8.py",
+      "sha256": "3f756af1c9c99faf8cd08e0357befcbe1ab56fc38c495355feb79d96a73bcb27"
+    }
+  ],
+  "not_executed": [
+    "language-model generation",
+    "GPU scoring",
+    "full experiment reruns"
+  ]
+}

@@ -1,0 +1,1902 @@
+{
+ "study1_armA": {
+  "crossed": {
+   "levels": {
+    "identity/whole": 0.1013,
+    "identity/soft": 0.1548,
+    "identity/hard": 0.1524,
+    "ada/whole": 0.3767,
+    "ada/soft": 0.4929,
+    "ada/hard": 0.4924,
+    "binormal/whole": 0.3853,
+    "binormal/soft": 0.515,
+    "binormal/hard": 0.5156
+   },
+   "scan effect | identity witness | soft - whole": {
+    "cells": 23,
+    "mean \u0394": 0.0535,
+    "lower (corrected t)": 0.0423,
+    "upper (corrected t)": 0.0647
+   },
+   "scan effect | identity witness | hard - whole": {
+    "cells": 23,
+    "mean \u0394": 0.0511,
+    "lower (corrected t)": 0.0392,
+    "upper (corrected t)": 0.0631
+   },
+   "scan effect | ada witness | soft - whole": {
+    "cells": 23,
+    "mean \u0394": 0.1161,
+    "lower (corrected t)": 0.1007,
+    "upper (corrected t)": 0.1315
+   },
+   "scan effect | ada witness | hard - whole": {
+    "cells": 23,
+    "mean \u0394": 0.1157,
+    "lower (corrected t)": 0.0999,
+    "upper (corrected t)": 0.1315
+   },
+   "scan effect | binormal witness | soft - whole": {
+    "cells": 23,
+    "mean \u0394": 0.1297,
+    "lower (corrected t)": 0.1121,
+    "upper (corrected t)": 0.1472
+   },
+   "scan effect | binormal witness | hard - whole": {
+    "cells": 23,
+    "mean \u0394": 0.1302,
+    "lower (corrected t)": 0.1148,
+    "upper (corrected t)": 0.1457
+   },
+   "witness effect | whole | binormal - ada": {
+    "cells": 23,
+    "mean \u0394": 0.0086,
+    "lower (corrected t)": -0.0002,
+    "upper (corrected t)": 0.0174
+   },
+   "witness effect | soft | binormal - ada": {
+    "cells": 23,
+    "mean \u0394": 0.0221,
+    "lower (corrected t)": 0.008,
+    "upper (corrected t)": 0.0362
+   },
+   "witness effect | hard | binormal - ada": {
+    "cells": 23,
+    "mean \u0394": 0.0232,
+    "lower (corrected t)": 0.0131,
+    "upper (corrected t)": 0.0333
+   },
+   "interaction | (binormal soft - whole) - (ada soft - whole)": {
+    "mean \u0394": 0.0135,
+    "lower (corrected t)": 0.0056,
+    "upper (corrected t)": 0.0214
+   }
+  },
+  "reading": {
+   "S = V9 - binormal whole (scan)": {
+    "cells": 23,
+    "mean \u0394": 0.1297,
+    "lower (corrected t)": 0.1121,
+    "upper (corrected t)": 0.1472
+   },
+   "G = V9 - AdaDetectGPT (total)": {
+    "cells": 23,
+    "mean \u0394": 0.1383,
+    "lower (corrected t)": 0.1166,
+    "upper (corrected t)": 0.1599
+   },
+   "W = binormal whole - AdaDetectGPT (witness)": {
+    "cells": 23,
+    "mean \u0394": 0.0086,
+    "lower (corrected t)": -0.0002,
+    "upper (corrected t)": 0.0174
+   },
+   "reading": "the scan is the main source of the gain"
+  },
+  "comparisons": {
+   "V9 change-point mixture, V4 witness - V1 AdaDetectGPT (released code)": {
+    "cells": 23,
+    "mean \u0394": 0.1383,
+    "lower (corrected t)": 0.1166,
+    "upper (corrected t)": 0.1599,
+    "cells won": 23,
+    "lost": 0,
+    "worst cell": 0.0185,
+    "worst cell at": "llama3-8b/recipes",
+    "mean": 0.1365,
+    "lower (bootstrap)": 0.1216,
+    "upper (bootstrap)": 0.1512,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 23,
+    "mean \u0394": 0.4137,
+    "lower (corrected t)": 0.3939,
+    "upper (corrected t)": 0.4335,
+    "cells won": 23,
+    "lost": 0,
+    "worst cell": 0.2329,
+    "worst cell at": "mistralai-7b/news",
+    "mean": 0.4135,
+    "lower (bootstrap)": 0.3939,
+    "upper (bootstrap)": 0.4324,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - CUSUM-max change-point test (Li et al. 2026), V4 witness": {
+    "cells": 23,
+    "mean \u0394": 0.4793,
+    "lower (corrected t)": 0.4627,
+    "upper (corrected t)": 0.496,
+    "cells won": 23,
+    "lost": 0,
+    "worst cell": 0.2473,
+    "worst cell at": "mistralai-7b/recipes",
+    "mean": 0.4768,
+    "lower (bootstrap)": 0.4591,
+    "upper (bootstrap)": 0.4933,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V4 + between-passage covariance": {
+    "cells": 23,
+    "mean \u0394": 0.1297,
+    "lower (corrected t)": 0.1121,
+    "upper (corrected t)": 0.1472,
+    "cells won": 23,
+    "lost": 0,
+    "worst cell": 0.0551,
+    "worst cell at": "mistralai-7b/recipes",
+    "mean": 0.1277,
+    "lower (bootstrap)": 0.1122,
+    "upper (bootstrap)": 0.1428,
+    "draws": 1000
+   },
+   "Max-suffix scan, V4 witness - V4 + between-passage covariance": {
+    "cells": 23,
+    "mean \u0394": 0.1302,
+    "lower (corrected t)": 0.1148,
+    "upper (corrected t)": 0.1457,
+    "cells won": 23,
+    "lost": 0,
+    "worst cell": 0.0219,
+    "worst cell at": "mistralai-7b/recipes",
+    "mean": 0.1292,
+    "lower (bootstrap)": 0.1135,
+    "upper (bootstrap)": 0.1437,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, soft suffix scan - V1 AdaDetectGPT (released code)": {
+    "cells": 23,
+    "mean \u0394": 0.1161,
+    "lower (corrected t)": 0.1007,
+    "upper (corrected t)": 0.1315,
+    "cells won": 23,
+    "lost": 0,
+    "worst cell": 0.0527,
+    "worst cell at": "llama3-8b/reviews",
+    "mean": 0.114,
+    "lower (bootstrap)": 0.1019,
+    "upper (bootstrap)": 0.126,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, hard suffix scan - V1 AdaDetectGPT (released code)": {
+    "cells": 23,
+    "mean \u0394": 0.1157,
+    "lower (corrected t)": 0.0999,
+    "upper (corrected t)": 0.1315,
+    "cells won": 23,
+    "lost": 0,
+    "worst cell": 0.033,
+    "worst cell at": "mistralai-7b/recipes",
+    "mean": 0.1142,
+    "lower (bootstrap)": 0.1022,
+    "upper (bootstrap)": 0.1257,
+    "draws": 1000
+   },
+   "Fast-DetectGPT terms, soft suffix scan - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 23,
+    "mean \u0394": 0.0535,
+    "lower (corrected t)": 0.0423,
+    "upper (corrected t)": 0.0647,
+    "cells won": 23,
+    "lost": 0,
+    "worst cell": 0.0109,
+    "worst cell at": "mistralai-7b/wiki",
+    "mean": 0.0532,
+    "lower (bootstrap)": 0.0462,
+    "upper (bootstrap)": 0.0605,
+    "draws": 1000
+   },
+   "FS suffix-scanned Fast-DetectGPT - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 23,
+    "mean \u0394": 0.0511,
+    "lower (corrected t)": 0.0392,
+    "upper (corrected t)": 0.0631,
+    "cells won": 22,
+    "lost": 1,
+    "worst cell": -0.0013,
+    "worst cell at": "llama3-8b/news",
+    "mean": 0.0511,
+    "lower (bootstrap)": 0.0438,
+    "upper (bootstrap)": 0.0587,
+    "draws": 1000
+   },
+   "V4 + between-passage covariance - V1 AdaDetectGPT (released code)": {
+    "cells": 23,
+    "mean \u0394": 0.0086,
+    "lower (corrected t)": -0.0002,
+    "upper (corrected t)": 0.0174,
+    "cells won": 13,
+    "lost": 10,
+    "worst cell": -0.0719,
+    "worst cell at": "llama3-8b/recipes",
+    "mean": 0.0088,
+    "lower (bootstrap)": 0.0024,
+    "upper (bootstrap)": 0.0148,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - AdaDetectGPT witness, soft suffix scan": {
+    "cells": 23,
+    "mean \u0394": 0.0221,
+    "lower (corrected t)": 0.008,
+    "upper (corrected t)": 0.0362,
+    "cells won": 13,
+    "lost": 10,
+    "worst cell": -0.0582,
+    "worst cell at": "llama3-8b/recipes",
+    "mean": 0.0225,
+    "lower (bootstrap)": 0.0151,
+    "upper (bootstrap)": 0.0293,
+    "draws": 1000
+   }
+  },
+  "levels": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "TPR@1%": 0.4924,
+    "mean": 0.4935,
+    "lower (bootstrap)": 0.48,
+    "upper (bootstrap)": 0.5071,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "TPR@1%": 0.4929,
+    "mean": 0.4933,
+    "lower (bootstrap)": 0.4792,
+    "upper (bootstrap)": 0.5066,
+    "draws": 1000
+   },
+   "CUSUM-max change-point test (Li et al. 2026), V4 witness": {
+    "TPR@1%": 0.0356,
+    "mean": 0.039,
+    "lower (bootstrap)": 0.0342,
+    "upper (bootstrap)": 0.0443,
+    "draws": 1000
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "TPR@1%": 0.1524,
+    "mean": 0.1533,
+    "lower (bootstrap)": 0.1426,
+    "upper (bootstrap)": 0.1636,
+    "draws": 1000
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "TPR@1%": 0.1548,
+    "mean": 0.1555,
+    "lower (bootstrap)": 0.1442,
+    "upper (bootstrap)": 0.1656,
+    "draws": 1000
+   },
+   "Max-suffix scan, V4 witness": {
+    "TPR@1%": 0.5156,
+    "mean": 0.5173,
+    "lower (bootstrap)": 0.5011,
+    "upper (bootstrap)": 0.5335,
+    "draws": 1000
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "TPR@1%": 0.1013,
+    "mean": 0.1022,
+    "lower (bootstrap)": 0.0916,
+    "upper (bootstrap)": 0.1116,
+    "draws": 1000
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "TPR@1%": 0.3767,
+    "mean": 0.3793,
+    "lower (bootstrap)": 0.3656,
+    "upper (bootstrap)": 0.3927,
+    "draws": 1000
+   },
+   "V4 + between-passage covariance": {
+    "TPR@1%": 0.3853,
+    "mean": 0.3881,
+    "lower (bootstrap)": 0.3721,
+    "upper (bootstrap)": 0.4032,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness": {
+    "TPR@1%": 0.515,
+    "mean": 0.5157,
+    "lower (bootstrap)": 0.4987,
+    "upper (bootstrap)": 0.5324,
+    "draws": 1000
+   }
+  },
+  "fpr": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "mean achieved FPR": 0.00935,
+    "lower (bootstrap)": 0.0093,
+    "upper (bootstrap)": 0.0109,
+    "draws": 1000.0
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "mean achieved FPR": 0.00925,
+    "lower (bootstrap)": 0.0092,
+    "upper (bootstrap)": 0.0107,
+    "draws": 1000.0
+   },
+   "CUSUM-max change-point test (Li et al. 2026), V4 witness": {
+    "mean achieved FPR": 0.00885,
+    "lower (bootstrap)": 0.009,
+    "upper (bootstrap)": 0.0106,
+    "draws": 1000.0
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "mean achieved FPR": 0.00908,
+    "lower (bootstrap)": 0.0088,
+    "upper (bootstrap)": 0.0104,
+    "draws": 1000.0
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "mean achieved FPR": 0.00853,
+    "lower (bootstrap)": 0.0086,
+    "upper (bootstrap)": 0.0102,
+    "draws": 1000.0
+   },
+   "Max-suffix scan, V4 witness": {
+    "mean achieved FPR": 0.00891,
+    "lower (bootstrap)": 0.0092,
+    "upper (bootstrap)": 0.0106,
+    "draws": 1000.0
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "mean achieved FPR": 0.00894,
+    "lower (bootstrap)": 0.009,
+    "upper (bootstrap)": 0.0106,
+    "draws": 1000.0
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "mean achieved FPR": 0.00906,
+    "lower (bootstrap)": 0.0093,
+    "upper (bootstrap)": 0.0107,
+    "draws": 1000.0
+   },
+   "V4 + between-passage covariance": {
+    "mean achieved FPR": 0.00904,
+    "lower (bootstrap)": 0.0091,
+    "upper (bootstrap)": 0.0105,
+    "draws": 1000.0
+   },
+   "V9 change-point mixture, V4 witness": {
+    "mean achieved FPR": 0.00918,
+    "lower (bootstrap)": 0.0092,
+    "upper (bootstrap)": 0.0106,
+    "draws": 1000.0
+   }
+  },
+  "fpr_cells": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "mean achieved FPR": 0.00935,
+    "share of (cell, rep) above target": 0.435,
+    "max (cell, rep)": 0.0308
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "mean achieved FPR": 0.00925,
+    "share of (cell, rep) above target": 0.396,
+    "max (cell, rep)": 0.0288
+   },
+   "CUSUM-max change-point test (Li et al. 2026), V4 witness": {
+    "mean achieved FPR": 0.00885,
+    "share of (cell, rep) above target": 0.352,
+    "max (cell, rep)": 0.0288
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "mean achieved FPR": 0.00908,
+    "share of (cell, rep) above target": 0.387,
+    "max (cell, rep)": 0.0439
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "mean achieved FPR": 0.00853,
+    "share of (cell, rep) above target": 0.348,
+    "max (cell, rep)": 0.0393
+   },
+   "Max-suffix scan, V4 witness": {
+    "mean achieved FPR": 0.00891,
+    "share of (cell, rep) above target": 0.4,
+    "max (cell, rep)": 0.0312
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "mean achieved FPR": 0.00894,
+    "share of (cell, rep) above target": 0.352,
+    "max (cell, rep)": 0.0427
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "mean achieved FPR": 0.00906,
+    "share of (cell, rep) above target": 0.378,
+    "max (cell, rep)": 0.0313
+   },
+   "V4 + between-passage covariance": {
+    "mean achieved FPR": 0.00904,
+    "share of (cell, rep) above target": 0.383,
+    "max (cell, rep)": 0.024
+   },
+   "V9 change-point mixture, V4 witness": {
+    "mean achieved FPR": 0.00918,
+    "share of (cell, rep) above target": 0.391,
+    "max (cell, rep)": 0.0364
+   }
+  },
+  "calibration_spread": {
+   "n": 856,
+   "k": 8,
+   "mean": 0.00933,
+   "5%": 0.00466,
+   "95%": 0.0153,
+   "P(realised FPR > gamma)": 0.377
+  }
+ },
+ "study1_armB": {
+  "crossed": {
+   "levels": {
+    "identity/whole": 0.4174,
+    "identity/soft": 0.3687,
+    "identity/hard": 0.406,
+    "ada/whole": 0.0565,
+    "ada/soft": 0.0478,
+    "ada/hard": 0.0458,
+    "binormal/whole": 0.249,
+    "binormal/soft": 0.2328,
+    "binormal/hard": 0.2571
+   },
+   "scan effect | identity witness | soft - whole": {
+    "cells": 88,
+    "mean \u0394": -0.0487,
+    "lower (corrected t)": -0.0612,
+    "upper (corrected t)": -0.0361
+   },
+   "scan effect | identity witness | hard - whole": {
+    "cells": 88,
+    "mean \u0394": -0.0114,
+    "lower (corrected t)": -0.0241,
+    "upper (corrected t)": 0.0013
+   },
+   "scan effect | ada witness | soft - whole": {
+    "cells": 88,
+    "mean \u0394": -0.0086,
+    "lower (corrected t)": -0.0174,
+    "upper (corrected t)": 0.0001
+   },
+   "scan effect | ada witness | hard - whole": {
+    "cells": 88,
+    "mean \u0394": -0.0107,
+    "lower (corrected t)": -0.0187,
+    "upper (corrected t)": -0.0027
+   },
+   "scan effect | binormal witness | soft - whole": {
+    "cells": 88,
+    "mean \u0394": -0.0162,
+    "lower (corrected t)": -0.0281,
+    "upper (corrected t)": -0.0044
+   },
+   "scan effect | binormal witness | hard - whole": {
+    "cells": 88,
+    "mean \u0394": 0.0081,
+    "lower (corrected t)": -0.0049,
+    "upper (corrected t)": 0.0211
+   },
+   "witness effect | whole | binormal - ada": {
+    "cells": 88,
+    "mean \u0394": 0.1926,
+    "lower (corrected t)": 0.1785,
+    "upper (corrected t)": 0.2066
+   },
+   "witness effect | soft | binormal - ada": {
+    "cells": 88,
+    "mean \u0394": 0.185,
+    "lower (corrected t)": 0.1711,
+    "upper (corrected t)": 0.1989
+   },
+   "witness effect | hard | binormal - ada": {
+    "cells": 88,
+    "mean \u0394": 0.2113,
+    "lower (corrected t)": 0.1938,
+    "upper (corrected t)": 0.2289
+   },
+   "interaction | (binormal soft - whole) - (ada soft - whole)": {
+    "mean \u0394": -0.0076,
+    "lower (corrected t)": -0.0194,
+    "upper (corrected t)": 0.0042
+   }
+  },
+  "reading": {
+   "S = V9 - binormal whole (scan)": {
+    "cells": 88,
+    "mean \u0394": -0.0162,
+    "lower (corrected t)": -0.0281,
+    "upper (corrected t)": -0.0044
+   },
+   "G = V9 - AdaDetectGPT (total)": {
+    "cells": 88,
+    "mean \u0394": 0.1763,
+    "lower (corrected t)": 0.1567,
+    "upper (corrected t)": 0.196
+   },
+   "W = binormal whole - AdaDetectGPT (witness)": {
+    "cells": 88,
+    "mean \u0394": 0.1926,
+    "lower (corrected t)": 0.1785,
+    "upper (corrected t)": 0.2066
+   },
+   "reading": "the witness explains the gain"
+  },
+  "comparisons": {
+   "V9 change-point mixture, V4 witness - V1 AdaDetectGPT (released code)": {
+    "cells": 88,
+    "mean \u0394": 0.1763,
+    "lower (corrected t)": 0.1567,
+    "upper (corrected t)": 0.196,
+    "cells won": 82,
+    "lost": 5,
+    "worst cell": -0.1271,
+    "worst cell at": "mpt/recipes",
+    "mean": 0.1769,
+    "lower (bootstrap)": 0.1593,
+    "upper (bootstrap)": 0.1956,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 88,
+    "mean \u0394": -0.1845,
+    "lower (corrected t)": -0.1962,
+    "upper (corrected t)": -0.1729,
+    "cells won": 14,
+    "lost": 74,
+    "worst cell": -0.6158,
+    "worst cell at": "gpt3/reddit",
+    "mean": -0.1833,
+    "lower (bootstrap)": -0.2044,
+    "upper (bootstrap)": -0.1616,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V4 + between-passage covariance": {
+    "cells": 88,
+    "mean \u0394": -0.0162,
+    "lower (corrected t)": -0.0281,
+    "upper (corrected t)": -0.0044,
+    "cells won": 32,
+    "lost": 55,
+    "worst cell": -0.3364,
+    "worst cell at": "llama-chat/reviews",
+    "mean": -0.0133,
+    "lower (bootstrap)": -0.0291,
+    "upper (bootstrap)": 0.0032,
+    "draws": 1000
+   },
+   "Max-suffix scan, V4 witness - V4 + between-passage covariance": {
+    "cells": 88,
+    "mean \u0394": 0.0081,
+    "lower (corrected t)": -0.0049,
+    "upper (corrected t)": 0.0211,
+    "cells won": 45,
+    "lost": 43,
+    "worst cell": -0.2678,
+    "worst cell at": "llama-chat/reviews",
+    "mean": 0.0115,
+    "lower (bootstrap)": -0.0025,
+    "upper (bootstrap)": 0.0263,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, soft suffix scan - V1 AdaDetectGPT (released code)": {
+    "cells": 88,
+    "mean \u0394": -0.0086,
+    "lower (corrected t)": -0.0174,
+    "upper (corrected t)": 0.0001,
+    "cells won": 20,
+    "lost": 44,
+    "worst cell": -0.1381,
+    "worst cell at": "mistral/abstracts",
+    "mean": -0.0089,
+    "lower (bootstrap)": -0.0157,
+    "upper (bootstrap)": -0.0019,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, hard suffix scan - V1 AdaDetectGPT (released code)": {
+    "cells": 88,
+    "mean \u0394": -0.0107,
+    "lower (corrected t)": -0.0187,
+    "upper (corrected t)": -0.0027,
+    "cells won": 22,
+    "lost": 42,
+    "worst cell": -0.1811,
+    "worst cell at": "mistral/abstracts",
+    "mean": -0.0111,
+    "lower (bootstrap)": -0.0185,
+    "upper (bootstrap)": -0.004,
+    "draws": 1000
+   },
+   "Fast-DetectGPT terms, soft suffix scan - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 88,
+    "mean \u0394": -0.0487,
+    "lower (corrected t)": -0.0612,
+    "upper (corrected t)": -0.0361,
+    "cells won": 27,
+    "lost": 61,
+    "worst cell": -0.4817,
+    "worst cell at": "llama-chat/books",
+    "mean": -0.0483,
+    "lower (bootstrap)": -0.0623,
+    "upper (bootstrap)": -0.033,
+    "draws": 1000
+   },
+   "FS suffix-scanned Fast-DetectGPT - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 88,
+    "mean \u0394": -0.0114,
+    "lower (corrected t)": -0.0241,
+    "upper (corrected t)": 0.0013,
+    "cells won": 33,
+    "lost": 55,
+    "worst cell": -0.3225,
+    "worst cell at": "llama-chat/books",
+    "mean": -0.0096,
+    "lower (bootstrap)": -0.0226,
+    "upper (bootstrap)": 0.003,
+    "draws": 1000
+   },
+   "V4 + between-passage covariance - V1 AdaDetectGPT (released code)": {
+    "cells": 88,
+    "mean \u0394": 0.1926,
+    "lower (corrected t)": 0.1785,
+    "upper (corrected t)": 0.2066,
+    "cells won": 74,
+    "lost": 9,
+    "worst cell": -0.2195,
+    "worst cell at": "mpt/recipes",
+    "mean": 0.1902,
+    "lower (bootstrap)": 0.172,
+    "upper (bootstrap)": 0.208,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - AdaDetectGPT witness, soft suffix scan": {
+    "cells": 88,
+    "mean \u0394": 0.185,
+    "lower (corrected t)": 0.1711,
+    "upper (corrected t)": 0.1989,
+    "cells won": 82,
+    "lost": 5,
+    "worst cell": -0.2576,
+    "worst cell at": "mpt/recipes",
+    "mean": 0.1858,
+    "lower (bootstrap)": 0.1691,
+    "upper (bootstrap)": 0.203,
+    "draws": 1000
+   }
+  },
+  "levels": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "TPR@1%": 0.0458,
+    "mean": 0.0464,
+    "lower (bootstrap)": 0.0421,
+    "upper (bootstrap)": 0.0505,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "TPR@1%": 0.0478,
+    "mean": 0.0486,
+    "lower (bootstrap)": 0.0442,
+    "upper (bootstrap)": 0.0531,
+    "draws": 1000
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "TPR@1%": 0.406,
+    "mean": 0.408,
+    "lower (bootstrap)": 0.3916,
+    "upper (bootstrap)": 0.4234,
+    "draws": 1000
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "TPR@1%": 0.3687,
+    "mean": 0.3694,
+    "lower (bootstrap)": 0.3535,
+    "upper (bootstrap)": 0.3845,
+    "draws": 1000
+   },
+   "Max-suffix scan, V4 witness": {
+    "TPR@1%": 0.2571,
+    "mean": 0.2593,
+    "lower (bootstrap)": 0.2441,
+    "upper (bootstrap)": 0.2772,
+    "draws": 1000
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "TPR@1%": 0.4174,
+    "mean": 0.4177,
+    "lower (bootstrap)": 0.3974,
+    "upper (bootstrap)": 0.4359,
+    "draws": 1000
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "TPR@1%": 0.0565,
+    "mean": 0.0575,
+    "lower (bootstrap)": 0.0503,
+    "upper (bootstrap)": 0.0654,
+    "draws": 1000
+   },
+   "V4 + between-passage covariance": {
+    "TPR@1%": 0.249,
+    "mean": 0.2478,
+    "lower (bootstrap)": 0.2308,
+    "upper (bootstrap)": 0.2639,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness": {
+    "TPR@1%": 0.2328,
+    "mean": 0.2344,
+    "lower (bootstrap)": 0.2183,
+    "upper (bootstrap)": 0.2521,
+    "draws": 1000
+   }
+  },
+  "fpr": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "mean achieved FPR": 0.00948,
+    "lower (bootstrap)": 0.0095,
+    "upper (bootstrap)": 0.011,
+    "draws": 1000.0
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "mean achieved FPR": 0.00935,
+    "lower (bootstrap)": 0.0093,
+    "upper (bootstrap)": 0.0109,
+    "draws": 1000.0
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "mean achieved FPR": 0.00946,
+    "lower (bootstrap)": 0.0095,
+    "upper (bootstrap)": 0.0109,
+    "draws": 1000.0
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "mean achieved FPR": 0.00946,
+    "lower (bootstrap)": 0.0095,
+    "upper (bootstrap)": 0.0111,
+    "draws": 1000.0
+   },
+   "Max-suffix scan, V4 witness": {
+    "mean achieved FPR": 0.00932,
+    "lower (bootstrap)": 0.0093,
+    "upper (bootstrap)": 0.0105,
+    "draws": 1000.0
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "mean achieved FPR": 0.00948,
+    "lower (bootstrap)": 0.0095,
+    "upper (bootstrap)": 0.0109,
+    "draws": 1000.0
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "mean achieved FPR": 0.00964,
+    "lower (bootstrap)": 0.0096,
+    "upper (bootstrap)": 0.0111,
+    "draws": 1000.0
+   },
+   "V4 + between-passage covariance": {
+    "mean achieved FPR": 0.00941,
+    "lower (bootstrap)": 0.0096,
+    "upper (bootstrap)": 0.0107,
+    "draws": 1000.0
+   },
+   "V9 change-point mixture, V4 witness": {
+    "mean achieved FPR": 0.00916,
+    "lower (bootstrap)": 0.0092,
+    "upper (bootstrap)": 0.0105,
+    "draws": 1000.0
+   }
+  },
+  "fpr_cells": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "mean achieved FPR": 0.00948,
+    "share of (cell, rep) above target": 0.392,
+    "max (cell, rep)": 0.0415
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "mean achieved FPR": 0.00935,
+    "share of (cell, rep) above target": 0.386,
+    "max (cell, rep)": 0.0415
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "mean achieved FPR": 0.00946,
+    "share of (cell, rep) above target": 0.394,
+    "max (cell, rep)": 0.0452
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "mean achieved FPR": 0.00946,
+    "share of (cell, rep) above target": 0.403,
+    "max (cell, rep)": 0.0429
+   },
+   "Max-suffix scan, V4 witness": {
+    "mean achieved FPR": 0.00932,
+    "share of (cell, rep) above target": 0.405,
+    "max (cell, rep)": 0.0312
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "mean achieved FPR": 0.00948,
+    "share of (cell, rep) above target": 0.426,
+    "max (cell, rep)": 0.0538
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "mean achieved FPR": 0.00964,
+    "share of (cell, rep) above target": 0.402,
+    "max (cell, rep)": 0.0455
+   },
+   "V4 + between-passage covariance": {
+    "mean achieved FPR": 0.00941,
+    "share of (cell, rep) above target": 0.41,
+    "max (cell, rep)": 0.034
+   },
+   "V9 change-point mixture, V4 witness": {
+    "mean achieved FPR": 0.00916,
+    "share of (cell, rep) above target": 0.397,
+    "max (cell, rep)": 0.0315
+   }
+  },
+  "calibration_spread": {
+   "n": 850,
+   "k": 8,
+   "mean": 0.0094,
+   "5%": 0.00469,
+   "95%": 0.01541,
+   "P(realised FPR > gamma)": 0.385
+  }
+ },
+ "study2_mixed": {
+  "crossed": {
+   "levels": {
+    "identity/whole": 0.0903,
+    "identity/soft": 0.1353,
+    "identity/hard": 0.134,
+    "ada/whole": 0.3183,
+    "ada/soft": 0.4141,
+    "ada/hard": 0.4155,
+    "binormal/whole": 0.3413,
+    "binormal/soft": 0.4766,
+    "binormal/hard": 0.4781
+   },
+   "scan effect | identity witness | soft - whole": {
+    "cells": 6,
+    "mean \u0394": 0.0451,
+    "lower (corrected t)": 0.0331,
+    "upper (corrected t)": 0.057
+   },
+   "scan effect | identity witness | hard - whole": {
+    "cells": 6,
+    "mean \u0394": 0.0438,
+    "lower (corrected t)": 0.0322,
+    "upper (corrected t)": 0.0554
+   },
+   "scan effect | ada witness | soft - whole": {
+    "cells": 6,
+    "mean \u0394": 0.0959,
+    "lower (corrected t)": 0.0811,
+    "upper (corrected t)": 0.1107
+   },
+   "scan effect | ada witness | hard - whole": {
+    "cells": 6,
+    "mean \u0394": 0.0973,
+    "lower (corrected t)": 0.0807,
+    "upper (corrected t)": 0.1139
+   },
+   "scan effect | binormal witness | soft - whole": {
+    "cells": 6,
+    "mean \u0394": 0.1353,
+    "lower (corrected t)": 0.1184,
+    "upper (corrected t)": 0.1522
+   },
+   "scan effect | binormal witness | hard - whole": {
+    "cells": 6,
+    "mean \u0394": 0.1368,
+    "lower (corrected t)": 0.1068,
+    "upper (corrected t)": 0.1668
+   },
+   "witness effect | whole | binormal - ada": {
+    "cells": 6,
+    "mean \u0394": 0.023,
+    "lower (corrected t)": 0.006,
+    "upper (corrected t)": 0.0401
+   },
+   "witness effect | soft | binormal - ada": {
+    "cells": 6,
+    "mean \u0394": 0.0624,
+    "lower (corrected t)": 0.0454,
+    "upper (corrected t)": 0.0795
+   },
+   "witness effect | hard | binormal - ada": {
+    "cells": 6,
+    "mean \u0394": 0.0626,
+    "lower (corrected t)": 0.0454,
+    "upper (corrected t)": 0.0797
+   },
+   "interaction | (binormal soft - whole) - (ada soft - whole)": {
+    "mean \u0394": 0.0394,
+    "lower (corrected t)": 0.0165,
+    "upper (corrected t)": 0.0623
+   }
+  },
+  "reading": {
+   "S = V9 - binormal whole (scan)": {
+    "cells": 6,
+    "mean \u0394": 0.1353,
+    "lower (corrected t)": 0.1184,
+    "upper (corrected t)": 0.1522
+   },
+   "G = V9 - AdaDetectGPT (total)": {
+    "cells": 6,
+    "mean \u0394": 0.1583,
+    "lower (corrected t)": 0.1509,
+    "upper (corrected t)": 0.1658
+   },
+   "W = binormal whole - AdaDetectGPT (witness)": {
+    "cells": 6,
+    "mean \u0394": 0.023,
+    "lower (corrected t)": 0.006,
+    "upper (corrected t)": 0.0401
+   },
+   "reading": "the scan is the main source of the gain"
+  },
+  "comparisons": {
+   "FS suffix-scanned Fast-DetectGPT - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 6,
+    "mean \u0394": 0.0438,
+    "lower (corrected t)": 0.0322,
+    "upper (corrected t)": 0.0554,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.0242,
+    "worst cell at": "mistralai-7b/bbc2025",
+    "mean": 0.0441,
+    "lower (bootstrap)": 0.0319,
+    "upper (bootstrap)": 0.0564,
+    "draws": 1000
+   },
+   "BS suffix-scanned Binoculars - Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "cells": 6,
+    "mean \u0394": 0.011,
+    "lower (corrected t)": 0.0036,
+    "upper (corrected t)": 0.0184,
+    "cells won": 5,
+    "lost": 1,
+    "worst cell": -0.0039,
+    "worst cell at": "mistralai-7b/bbc2025",
+    "mean": 0.0117,
+    "lower (bootstrap)": 0.0044,
+    "upper (bootstrap)": 0.0189,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": 0.1583,
+    "lower (corrected t)": 0.1509,
+    "upper (corrected t)": 0.1658,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.0889,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.1615,
+    "lower (bootstrap)": 0.1425,
+    "upper (bootstrap)": 0.1799,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 6,
+    "mean \u0394": 0.3863,
+    "lower (corrected t)": 0.3678,
+    "upper (corrected t)": 0.4049,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.3052,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.3891,
+    "lower (bootstrap)": 0.3643,
+    "upper (bootstrap)": 0.4129,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "cells": 6,
+    "mean \u0394": 0.4455,
+    "lower (corrected t)": 0.4308,
+    "upper (corrected t)": 0.4601,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.3566,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.4497,
+    "lower (bootstrap)": 0.4271,
+    "upper (bootstrap)": 0.4722,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V4 + between-passage covariance": {
+    "cells": 6,
+    "mean \u0394": 0.1353,
+    "lower (corrected t)": 0.1184,
+    "upper (corrected t)": 0.1522,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.1163,
+    "worst cell at": "mistralai-7b/arxiv2025",
+    "mean": 0.1356,
+    "lower (bootstrap)": 0.1176,
+    "upper (bootstrap)": 0.1544,
+    "draws": 1000
+   },
+   "Max-suffix scan, V4 witness - V4 + between-passage covariance": {
+    "cells": 6,
+    "mean \u0394": 0.1368,
+    "lower (corrected t)": 0.1068,
+    "upper (corrected t)": 0.1668,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.112,
+    "worst cell at": "mistralai-7b/bbc2025",
+    "mean": 0.1334,
+    "lower (bootstrap)": 0.113,
+    "upper (bootstrap)": 0.154,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, soft suffix scan - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": 0.0959,
+    "lower (corrected t)": 0.0811,
+    "upper (corrected t)": 0.1107,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.0673,
+    "worst cell at": "mistralai-7b/arxiv2025",
+    "mean": 0.0956,
+    "lower (bootstrap)": 0.0828,
+    "upper (bootstrap)": 0.1079,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, hard suffix scan - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": 0.0973,
+    "lower (corrected t)": 0.0807,
+    "upper (corrected t)": 0.1139,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.0693,
+    "worst cell at": "mistralai-7b/arxiv2025",
+    "mean": 0.0975,
+    "lower (bootstrap)": 0.0837,
+    "upper (bootstrap)": 0.11,
+    "draws": 1000
+   },
+   "Fast-DetectGPT terms, soft suffix scan - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 6,
+    "mean \u0394": 0.0451,
+    "lower (corrected t)": 0.0331,
+    "upper (corrected t)": 0.057,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.0346,
+    "worst cell at": "mistralai-7b/bbc2025",
+    "mean": 0.0456,
+    "lower (bootstrap)": 0.0341,
+    "upper (bootstrap)": 0.0574,
+    "draws": 1000
+   },
+   "V4 + between-passage covariance - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": 0.023,
+    "lower (corrected t)": 0.006,
+    "upper (corrected t)": 0.0401,
+    "cells won": 2,
+    "lost": 4,
+    "worst cell": -0.049,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.0259,
+    "lower (bootstrap)": 0.0098,
+    "upper (bootstrap)": 0.0405,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - AdaDetectGPT witness, soft suffix scan": {
+    "cells": 6,
+    "mean \u0394": 0.0624,
+    "lower (corrected t)": 0.0454,
+    "upper (corrected t)": 0.0795,
+    "cells won": 4,
+    "lost": 2,
+    "worst cell": -0.0297,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.0659,
+    "lower (bootstrap)": 0.0494,
+    "upper (bootstrap)": 0.0822,
+    "draws": 1000
+   }
+  },
+  "levels": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "TPR@1%": 0.4155,
+    "mean": 0.4165,
+    "lower (bootstrap)": 0.4011,
+    "upper (bootstrap)": 0.4308,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "TPR@1%": 0.4141,
+    "mean": 0.4146,
+    "lower (bootstrap)": 0.3997,
+    "upper (bootstrap)": 0.43,
+    "draws": 1000
+   },
+   "BS suffix-scanned Binoculars": {
+    "TPR@1%": 0.0421,
+    "mean": 0.0424,
+    "lower (bootstrap)": 0.0356,
+    "upper (bootstrap)": 0.0497,
+    "draws": 1000
+   },
+   "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "TPR@1%": 0.0311,
+    "mean": 0.0307,
+    "lower (bootstrap)": 0.0253,
+    "upper (bootstrap)": 0.0367,
+    "draws": 1000
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "TPR@1%": 0.134,
+    "mean": 0.1354,
+    "lower (bootstrap)": 0.1219,
+    "upper (bootstrap)": 0.1488,
+    "draws": 1000
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "TPR@1%": 0.1353,
+    "mean": 0.137,
+    "lower (bootstrap)": 0.1239,
+    "upper (bootstrap)": 0.1518,
+    "draws": 1000
+   },
+   "Max-suffix scan, V4 witness": {
+    "TPR@1%": 0.4781,
+    "mean": 0.4782,
+    "lower (bootstrap)": 0.4566,
+    "upper (bootstrap)": 0.5011,
+    "draws": 1000
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "TPR@1%": 0.0903,
+    "mean": 0.0913,
+    "lower (bootstrap)": 0.0808,
+    "upper (bootstrap)": 0.1023,
+    "draws": 1000
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "TPR@1%": 0.3183,
+    "mean": 0.319,
+    "lower (bootstrap)": 0.3032,
+    "upper (bootstrap)": 0.3344,
+    "draws": 1000
+   },
+   "V4 + between-passage covariance": {
+    "TPR@1%": 0.3413,
+    "mean": 0.3449,
+    "lower (bootstrap)": 0.3236,
+    "upper (bootstrap)": 0.3666,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness": {
+    "TPR@1%": 0.4766,
+    "mean": 0.4805,
+    "lower (bootstrap)": 0.4588,
+    "upper (bootstrap)": 0.5019,
+    "draws": 1000
+   }
+  },
+  "fpr": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "mean achieved FPR": 0.00989,
+    "lower (bootstrap)": 0.0094,
+    "upper (bootstrap)": 0.0115,
+    "draws": 1000.0
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "mean achieved FPR": 0.00986,
+    "lower (bootstrap)": 0.0093,
+    "upper (bootstrap)": 0.0113,
+    "draws": 1000.0
+   },
+   "BS suffix-scanned Binoculars": {
+    "mean achieved FPR": 0.00968,
+    "lower (bootstrap)": 0.009,
+    "upper (bootstrap)": 0.0111,
+    "draws": 1000.0
+   },
+   "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "mean achieved FPR": 0.01011,
+    "lower (bootstrap)": 0.009,
+    "upper (bootstrap)": 0.0116,
+    "draws": 1000.0
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "mean achieved FPR": 0.00946,
+    "lower (bootstrap)": 0.0087,
+    "upper (bootstrap)": 0.0108,
+    "draws": 1000.0
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "mean achieved FPR": 0.00905,
+    "lower (bootstrap)": 0.0085,
+    "upper (bootstrap)": 0.0106,
+    "draws": 1000.0
+   },
+   "Max-suffix scan, V4 witness": {
+    "mean achieved FPR": 0.01018,
+    "lower (bootstrap)": 0.0095,
+    "upper (bootstrap)": 0.0116,
+    "draws": 1000.0
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "mean achieved FPR": 0.00935,
+    "lower (bootstrap)": 0.0088,
+    "upper (bootstrap)": 0.011,
+    "draws": 1000.0
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "mean achieved FPR": 0.01014,
+    "lower (bootstrap)": 0.0092,
+    "upper (bootstrap)": 0.0115,
+    "draws": 1000.0
+   },
+   "V4 + between-passage covariance": {
+    "mean achieved FPR": 0.00996,
+    "lower (bootstrap)": 0.0095,
+    "upper (bootstrap)": 0.0118,
+    "draws": 1000.0
+   },
+   "V9 change-point mixture, V4 witness": {
+    "mean achieved FPR": 0.01034,
+    "lower (bootstrap)": 0.0099,
+    "upper (bootstrap)": 0.0119,
+    "draws": 1000.0
+   }
+  },
+  "fpr_cells": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "mean achieved FPR": 0.00989,
+    "share of (cell, rep) above target": 0.45,
+    "max (cell, rep)": 0.0192
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "mean achieved FPR": 0.00986,
+    "share of (cell, rep) above target": 0.383,
+    "max (cell, rep)": 0.0212
+   },
+   "BS suffix-scanned Binoculars": {
+    "mean achieved FPR": 0.00968,
+    "share of (cell, rep) above target": 0.417,
+    "max (cell, rep)": 0.0176
+   },
+   "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "mean achieved FPR": 0.01011,
+    "share of (cell, rep) above target": 0.483,
+    "max (cell, rep)": 0.0237
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "mean achieved FPR": 0.00946,
+    "share of (cell, rep) above target": 0.4,
+    "max (cell, rep)": 0.0192
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "mean achieved FPR": 0.00905,
+    "share of (cell, rep) above target": 0.383,
+    "max (cell, rep)": 0.0184
+   },
+   "Max-suffix scan, V4 witness": {
+    "mean achieved FPR": 0.01018,
+    "share of (cell, rep) above target": 0.533,
+    "max (cell, rep)": 0.0176
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "mean achieved FPR": 0.00935,
+    "share of (cell, rep) above target": 0.433,
+    "max (cell, rep)": 0.018
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "mean achieved FPR": 0.01014,
+    "share of (cell, rep) above target": 0.5,
+    "max (cell, rep)": 0.0216
+   },
+   "V4 + between-passage covariance": {
+    "mean achieved FPR": 0.00996,
+    "share of (cell, rep) above target": 0.4,
+    "max (cell, rep)": 0.02
+   },
+   "V9 change-point mixture, V4 witness": {
+    "mean achieved FPR": 0.01034,
+    "share of (cell, rep) above target": 0.55,
+    "max (cell, rep)": 0.0224
+   }
+  },
+  "calibration_spread": {
+   "n": 1248,
+   "k": 12,
+   "mean": 0.00961,
+   "5%": 0.00556,
+   "95%": 0.01455,
+   "P(realised FPR > gamma)": 0.407
+  },
+  "direct_table7": {
+   "V9 change-point mixture, V4 witness - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": 0.1583,
+    "lower (corrected t)": 0.1509,
+    "upper (corrected t)": 0.1658,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.0889,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.1615,
+    "lower (bootstrap)": 0.1425,
+    "upper (bootstrap)": 0.1799,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 6,
+    "mean \u0394": 0.3863,
+    "lower (corrected t)": 0.3678,
+    "upper (corrected t)": 0.4049,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.3052,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.3891,
+    "lower (bootstrap)": 0.3643,
+    "upper (bootstrap)": 0.4129,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "cells": 6,
+    "mean \u0394": 0.4455,
+    "lower (corrected t)": 0.4308,
+    "upper (corrected t)": 0.4601,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.3566,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.4497,
+    "lower (bootstrap)": 0.4271,
+    "upper (bootstrap)": 0.4722,
+    "draws": 1000
+   }
+  }
+ },
+ "study2_full": {
+  "crossed": {
+   "levels": {
+    "identity/whole": 0.2437,
+    "identity/soft": 0.2292,
+    "identity/hard": 0.2275,
+    "ada/whole": 0.5264,
+    "ada/soft": 0.5208,
+    "ada/hard": 0.5184,
+    "binormal/whole": 0.7406,
+    "binormal/soft": 0.7347,
+    "binormal/hard": 0.7356
+   },
+   "scan effect | identity witness | soft - whole": {
+    "cells": 6,
+    "mean \u0394": -0.0145,
+    "lower (corrected t)": -0.0339,
+    "upper (corrected t)": 0.0049
+   },
+   "scan effect | identity witness | hard - whole": {
+    "cells": 6,
+    "mean \u0394": -0.0162,
+    "lower (corrected t)": -0.0318,
+    "upper (corrected t)": -0.0006
+   },
+   "scan effect | ada witness | soft - whole": {
+    "cells": 6,
+    "mean \u0394": -0.0055,
+    "lower (corrected t)": -0.012,
+    "upper (corrected t)": 0.0009
+   },
+   "scan effect | ada witness | hard - whole": {
+    "cells": 6,
+    "mean \u0394": -0.008,
+    "lower (corrected t)": -0.0124,
+    "upper (corrected t)": -0.0036
+   },
+   "scan effect | binormal witness | soft - whole": {
+    "cells": 6,
+    "mean \u0394": -0.0059,
+    "lower (corrected t)": -0.0378,
+    "upper (corrected t)": 0.026
+   },
+   "scan effect | binormal witness | hard - whole": {
+    "cells": 6,
+    "mean \u0394": -0.0049,
+    "lower (corrected t)": -0.0405,
+    "upper (corrected t)": 0.0306
+   },
+   "witness effect | whole | binormal - ada": {
+    "cells": 6,
+    "mean \u0394": 0.2142,
+    "lower (corrected t)": 0.1846,
+    "upper (corrected t)": 0.2437
+   },
+   "witness effect | soft | binormal - ada": {
+    "cells": 6,
+    "mean \u0394": 0.2138,
+    "lower (corrected t)": 0.1937,
+    "upper (corrected t)": 0.2339
+   },
+   "witness effect | hard | binormal - ada": {
+    "cells": 6,
+    "mean \u0394": 0.2172,
+    "lower (corrected t)": 0.2029,
+    "upper (corrected t)": 0.2315
+   },
+   "interaction | (binormal soft - whole) - (ada soft - whole)": {
+    "mean \u0394": -0.0004,
+    "lower (corrected t)": -0.0326,
+    "upper (corrected t)": 0.0319
+   }
+  },
+  "reading": {
+   "S = V9 - binormal whole (scan)": {
+    "cells": 6,
+    "mean \u0394": -0.0059,
+    "lower (corrected t)": -0.0378,
+    "upper (corrected t)": 0.026
+   },
+   "G = V9 - AdaDetectGPT (total)": {
+    "cells": 6,
+    "mean \u0394": 0.2083,
+    "lower (corrected t)": 0.1857,
+    "upper (corrected t)": 0.2308
+   },
+   "W = binormal whole - AdaDetectGPT (witness)": {
+    "cells": 6,
+    "mean \u0394": 0.2142,
+    "lower (corrected t)": 0.1846,
+    "upper (corrected t)": 0.2437
+   },
+   "reading": "the witness explains the gain"
+  },
+  "comparisons": {
+   "FS suffix-scanned Fast-DetectGPT - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 6,
+    "mean \u0394": -0.0162,
+    "lower (corrected t)": -0.0318,
+    "upper (corrected t)": -0.0006,
+    "cells won": 2,
+    "lost": 4,
+    "worst cell": -0.0552,
+    "worst cell at": "mistralai-7b/bbc2025",
+    "mean": -0.0166,
+    "lower (bootstrap)": -0.0334,
+    "upper (bootstrap)": -0.0002,
+    "draws": 1000
+   },
+   "BS suffix-scanned Binoculars - Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "cells": 6,
+    "mean \u0394": -0.034,
+    "lower (corrected t)": -0.0421,
+    "upper (corrected t)": -0.0258,
+    "cells won": 0,
+    "lost": 6,
+    "worst cell": -0.0736,
+    "worst cell at": "llama3-8b/bbc2025",
+    "mean": -0.0329,
+    "lower (bootstrap)": -0.0456,
+    "upper (bootstrap)": -0.0197,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": 0.2083,
+    "lower (corrected t)": 0.1857,
+    "upper (corrected t)": 0.2308,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.0922,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.2082,
+    "lower (bootstrap)": 0.1876,
+    "upper (bootstrap)": 0.2283,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 6,
+    "mean \u0394": 0.491,
+    "lower (corrected t)": 0.4577,
+    "upper (corrected t)": 0.5242,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.3894,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.4911,
+    "lower (bootstrap)": 0.4646,
+    "upper (bootstrap)": 0.5161,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "cells": 6,
+    "mean \u0394": 0.6392,
+    "lower (corrected t)": 0.6168,
+    "upper (corrected t)": 0.6616,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.4815,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.6408,
+    "lower (bootstrap)": 0.6163,
+    "upper (bootstrap)": 0.6629,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V4 + between-passage covariance": {
+    "cells": 6,
+    "mean \u0394": -0.0059,
+    "lower (corrected t)": -0.0378,
+    "upper (corrected t)": 0.026,
+    "cells won": 2,
+    "lost": 4,
+    "worst cell": -0.0523,
+    "worst cell at": "mistralai-7b/bbc2025",
+    "mean": -0.0041,
+    "lower (bootstrap)": -0.0246,
+    "upper (bootstrap)": 0.0179,
+    "draws": 1000
+   },
+   "Max-suffix scan, V4 witness - V4 + between-passage covariance": {
+    "cells": 6,
+    "mean \u0394": -0.0049,
+    "lower (corrected t)": -0.0405,
+    "upper (corrected t)": 0.0306,
+    "cells won": 2,
+    "lost": 4,
+    "worst cell": -0.059,
+    "worst cell at": "mistralai-7b/bbc2025",
+    "mean": -0.0055,
+    "lower (bootstrap)": -0.0272,
+    "upper (bootstrap)": 0.0164,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, soft suffix scan - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": -0.0055,
+    "lower (corrected t)": -0.012,
+    "upper (corrected t)": 0.0009,
+    "cells won": 1,
+    "lost": 5,
+    "worst cell": -0.0162,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": -0.0061,
+    "lower (bootstrap)": -0.0114,
+    "upper (bootstrap)": -0.0014,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, hard suffix scan - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": -0.008,
+    "lower (corrected t)": -0.0124,
+    "upper (corrected t)": -0.0036,
+    "cells won": 1,
+    "lost": 5,
+    "worst cell": -0.0204,
+    "worst cell at": "qwen-7b/arxiv2025",
+    "mean": -0.0085,
+    "lower (bootstrap)": -0.0137,
+    "upper (bootstrap)": -0.0041,
+    "draws": 1000
+   },
+   "Fast-DetectGPT terms, soft suffix scan - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 6,
+    "mean \u0394": -0.0145,
+    "lower (corrected t)": -0.0339,
+    "upper (corrected t)": 0.0049,
+    "cells won": 2,
+    "lost": 4,
+    "worst cell": -0.0401,
+    "worst cell at": "mistralai-7b/bbc2025",
+    "mean": -0.0142,
+    "lower (bootstrap)": -0.0304,
+    "upper (bootstrap)": 0.0011,
+    "draws": 1000
+   },
+   "V4 + between-passage covariance - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": 0.2142,
+    "lower (corrected t)": 0.1846,
+    "upper (corrected t)": 0.2437,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.1027,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.2123,
+    "lower (bootstrap)": 0.1889,
+    "upper (bootstrap)": 0.2371,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - AdaDetectGPT witness, soft suffix scan": {
+    "cells": 6,
+    "mean \u0394": 0.2138,
+    "lower (corrected t)": 0.1937,
+    "upper (corrected t)": 0.2339,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.1083,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.2143,
+    "lower (bootstrap)": 0.193,
+    "upper (bootstrap)": 0.2347,
+    "draws": 1000
+   }
+  },
+  "levels": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "TPR@1%": 0.5184,
+    "mean": 0.5189,
+    "lower (bootstrap)": 0.5044,
+    "upper (bootstrap)": 0.5327,
+    "draws": 1000
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "TPR@1%": 0.5208,
+    "mean": 0.5214,
+    "lower (bootstrap)": 0.5072,
+    "upper (bootstrap)": 0.5348,
+    "draws": 1000
+   },
+   "BS suffix-scanned Binoculars": {
+    "TPR@1%": 0.0615,
+    "mean": 0.062,
+    "lower (bootstrap)": 0.0542,
+    "upper (bootstrap)": 0.0705,
+    "draws": 1000
+   },
+   "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "TPR@1%": 0.0955,
+    "mean": 0.0949,
+    "lower (bootstrap)": 0.0822,
+    "upper (bootstrap)": 0.1081,
+    "draws": 1000
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "TPR@1%": 0.2275,
+    "mean": 0.228,
+    "lower (bootstrap)": 0.2112,
+    "upper (bootstrap)": 0.2457,
+    "draws": 1000
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "TPR@1%": 0.2292,
+    "mean": 0.2304,
+    "lower (bootstrap)": 0.2138,
+    "upper (bootstrap)": 0.2489,
+    "draws": 1000
+   },
+   "Max-suffix scan, V4 witness": {
+    "TPR@1%": 0.7356,
+    "mean": 0.7343,
+    "lower (bootstrap)": 0.714,
+    "upper (bootstrap)": 0.7545,
+    "draws": 1000
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "TPR@1%": 0.2437,
+    "mean": 0.2446,
+    "lower (bootstrap)": 0.2266,
+    "upper (bootstrap)": 0.263,
+    "draws": 1000
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "TPR@1%": 0.5264,
+    "mean": 0.5275,
+    "lower (bootstrap)": 0.5126,
+    "upper (bootstrap)": 0.5421,
+    "draws": 1000
+   },
+   "V4 + between-passage covariance": {
+    "TPR@1%": 0.7406,
+    "mean": 0.7398,
+    "lower (bootstrap)": 0.7165,
+    "upper (bootstrap)": 0.7625,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness": {
+    "TPR@1%": 0.7347,
+    "mean": 0.7357,
+    "lower (bootstrap)": 0.7151,
+    "upper (bootstrap)": 0.7533,
+    "draws": 1000
+   }
+  },
+  "fpr": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "mean achieved FPR": 0.01055,
+    "lower (bootstrap)": 0.0097,
+    "upper (bootstrap)": 0.0118,
+    "draws": 1000.0
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "mean achieved FPR": 0.0105,
+    "lower (bootstrap)": 0.0098,
+    "upper (bootstrap)": 0.0119,
+    "draws": 1000.0
+   },
+   "BS suffix-scanned Binoculars": {
+    "mean achieved FPR": 0.00968,
+    "lower (bootstrap)": 0.009,
+    "upper (bootstrap)": 0.0111,
+    "draws": 1000.0
+   },
+   "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "mean achieved FPR": 0.01011,
+    "lower (bootstrap)": 0.009,
+    "upper (bootstrap)": 0.0116,
+    "draws": 1000.0
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "mean achieved FPR": 0.00946,
+    "lower (bootstrap)": 0.0087,
+    "upper (bootstrap)": 0.0108,
+    "draws": 1000.0
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "mean achieved FPR": 0.00905,
+    "lower (bootstrap)": 0.0085,
+    "upper (bootstrap)": 0.0106,
+    "draws": 1000.0
+   },
+   "Max-suffix scan, V4 witness": {
+    "mean achieved FPR": 0.01016,
+    "lower (bootstrap)": 0.0094,
+    "upper (bootstrap)": 0.0115,
+    "draws": 1000.0
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "mean achieved FPR": 0.00935,
+    "lower (bootstrap)": 0.0088,
+    "upper (bootstrap)": 0.011,
+    "draws": 1000.0
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "mean achieved FPR": 0.0099,
+    "lower (bootstrap)": 0.0091,
+    "upper (bootstrap)": 0.0115,
+    "draws": 1000.0
+   },
+   "V4 + between-passage covariance": {
+    "mean achieved FPR": 0.01037,
+    "lower (bootstrap)": 0.0095,
+    "upper (bootstrap)": 0.0117,
+    "draws": 1000.0
+   },
+   "V9 change-point mixture, V4 witness": {
+    "mean achieved FPR": 0.01025,
+    "lower (bootstrap)": 0.0098,
+    "upper (bootstrap)": 0.0118,
+    "draws": 1000.0
+   }
+  },
+  "fpr_cells": {
+   "AdaDetectGPT witness, hard suffix scan": {
+    "mean achieved FPR": 0.01055,
+    "share of (cell, rep) above target": 0.5,
+    "max (cell, rep)": 0.0232
+   },
+   "AdaDetectGPT witness, soft suffix scan": {
+    "mean achieved FPR": 0.0105,
+    "share of (cell, rep) above target": 0.533,
+    "max (cell, rep)": 0.02
+   },
+   "BS suffix-scanned Binoculars": {
+    "mean achieved FPR": 0.00968,
+    "share of (cell, rep) above target": 0.417,
+    "max (cell, rep)": 0.0176
+   },
+   "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "mean achieved FPR": 0.01011,
+    "share of (cell, rep) above target": 0.483,
+    "max (cell, rep)": 0.0237
+   },
+   "FS suffix-scanned Fast-DetectGPT": {
+    "mean achieved FPR": 0.00946,
+    "share of (cell, rep) above target": 0.4,
+    "max (cell, rep)": 0.0192
+   },
+   "Fast-DetectGPT terms, soft suffix scan": {
+    "mean achieved FPR": 0.00905,
+    "share of (cell, rep) above target": 0.383,
+    "max (cell, rep)": 0.0184
+   },
+   "Max-suffix scan, V4 witness": {
+    "mean achieved FPR": 0.01016,
+    "share of (cell, rep) above target": 0.533,
+    "max (cell, rep)": 0.016
+   },
+   "V0 Fast-DetectGPT (analytic, full passage)": {
+    "mean achieved FPR": 0.00935,
+    "share of (cell, rep) above target": 0.433,
+    "max (cell, rep)": 0.018
+   },
+   "V1 AdaDetectGPT (released code)": {
+    "mean achieved FPR": 0.0099,
+    "share of (cell, rep) above target": 0.4,
+    "max (cell, rep)": 0.024
+   },
+   "V4 + between-passage covariance": {
+    "mean achieved FPR": 0.01037,
+    "share of (cell, rep) above target": 0.5,
+    "max (cell, rep)": 0.0208
+   },
+   "V9 change-point mixture, V4 witness": {
+    "mean achieved FPR": 0.01025,
+    "share of (cell, rep) above target": 0.5,
+    "max (cell, rep)": 0.0208
+   }
+  },
+  "calibration_spread": {
+   "n": 1248,
+   "k": 12,
+   "mean": 0.00961,
+   "5%": 0.00556,
+   "95%": 0.01455,
+   "P(realised FPR > gamma)": 0.407
+  },
+  "direct_table7": {
+   "V9 change-point mixture, V4 witness - V1 AdaDetectGPT (released code)": {
+    "cells": 6,
+    "mean \u0394": 0.2083,
+    "lower (corrected t)": 0.1857,
+    "upper (corrected t)": 0.2308,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.0922,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.2082,
+    "lower (bootstrap)": 0.1876,
+    "upper (bootstrap)": 0.2283,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - V0 Fast-DetectGPT (analytic, full passage)": {
+    "cells": 6,
+    "mean \u0394": 0.491,
+    "lower (corrected t)": 0.4577,
+    "upper (corrected t)": 0.5242,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.3894,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.4911,
+    "lower (bootstrap)": 0.4646,
+    "upper (bootstrap)": 0.5161,
+    "draws": 1000
+   },
+   "V9 change-point mixture, V4 witness - Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+    "cells": 6,
+    "mean \u0394": 0.6392,
+    "lower (corrected t)": 0.6168,
+    "upper (corrected t)": 0.6616,
+    "cells won": 6,
+    "lost": 0,
+    "worst cell": 0.4815,
+    "worst cell at": "qwen-7b/bbc2025",
+    "mean": 0.6408,
+    "lower (bootstrap)": 0.6163,
+    "upper (bootstrap)": 0.6629,
+    "draws": 1000
+   }
+  }
+ }
+}

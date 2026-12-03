@@ -1,0 +1,30 @@
+{
+ "study1_armA": {
+  "compared": 920,
+  "missing": 0,
+  "max |TPR diff|": 0.0,
+  "max texts differing": 0.0,
+  "pass": true
+ },
+ "study1_armB": {
+  "compared": 3520,
+  "missing": 0,
+  "max |TPR diff|": 0.0,
+  "max texts differing": 0.0,
+  "pass": true
+ },
+ "study2_mixed": {
+  "compared": 420,
+  "missing": 0,
+  "max |TPR diff|": 0.0,
+  "max texts differing": 0.0,
+  "pass": true
+ },
+ "study2_full": {
+  "compared": 420,
+  "missing": 0,
+  "max |TPR diff|": 0.0,
+  "max texts differing": 0.0,
+  "pass": true
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "step7_run": "/content/drive/MyDrive/adaplus/runs/step7_865d84da9f",
+ "step8_run": "/content/drive/MyDrive/adaplus/runs/step8_2ef8f33385",
+ "post_sha": "d0b0d7bf385bd0ed28780e45208163882ba50cd6e471027a023e881f9d374cdc",
+ "code_sha": "0d792943491ff710614916540029090c2d680b9f9ed6ace115786c208bbbb967",
+ "versions": {
+  "python": "3.13.16",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "scipy": "1.16.3",
+  "cpus": 12,
+  "ram_gb": 56.9
+ },
+ "locked9": {
+  "cross": {
+   "identity/whole": "V0 Fast-DetectGPT (analytic, full passage)",
+   "identity/soft": "Fast-DetectGPT terms, soft suffix scan",
+   "identity/hard": "FS suffix-scanned Fast-DetectGPT",
+   "ada/whole": "V1 AdaDetectGPT (released code)",
+   "ada/soft": "AdaDetectGPT witness, soft suffix scan",
+   "ada/hard": "AdaDetectGPT witness, hard suffix scan",
+   "binormal/whole": "V4 + between-passage covariance",
+   "binormal/soft": "V9 change-point mixture, V4 witness",
+   "binormal/hard": "Max-suffix scan, V4 witness"
+  },
+  "B": 1000,
+  "gammas": [
+   0.01,
+   0.05
+  ],
+  "rule": "S=V9-V4 (scan), G=V9-V1 (total): lower(S)>0 & S>=G/2 -> scan main; lower(S)>0 & S<G/2 -> both; lower(S)<=0 -> witness explains the gain",
+  "reproduce_tol": "one text per cell"
+ },
+ "smoke": false,
+ "time": "Tue Dec  1 11:22:26 2026"
+}

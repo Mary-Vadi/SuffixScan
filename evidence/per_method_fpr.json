@@ -1,0 +1,218 @@
+{
+  "arm_a_all_reps.csv": {
+    "V0 Fast-DetectGPT (analytic, full passage)": {
+      "mean": 0.008935810101515687,
+      "max": 0.042735042735042736,
+      "share": 0.3521739130434783,
+      "n": 230
+    },
+    "V1 AdaDetectGPT (released code)": {
+      "mean": 0.009064571365092259,
+      "max": 0.03133903133903134,
+      "share": 0.3782608695652174,
+      "n": 230
+    },
+    "V9 change-point mixture, V4 witness": {
+      "mean": 0.009175149018255807,
+      "max": 0.036414565826330535,
+      "share": 0.391304347826087,
+      "n": 230
+    },
+    "V13 change-point LR, estimated drifts": {
+      "mean": 0.009124151791302812,
+      "max": 0.03361344537815126,
+      "share": 0.4043478260869565,
+      "n": 230
+    },
+    "CUSUM-max change-point test (Li et al. 2026), V4 witness": {
+      "mean": 0.008852853593057309,
+      "max": 0.02877697841726619,
+      "share": 0.3521739130434783,
+      "n": 230
+    },
+    "CUSUM-max, drift form (Gaussian GLR), V4 witness": {
+      "mean": 0.009543866085284725,
+      "max": 0.04481792717086835,
+      "share": 0.39565217391304347,
+      "n": 230
+    },
+    "Max-suffix scan, V4 witness": {
+      "mean": 0.008906198031798802,
+      "max": 0.03117505995203837,
+      "share": 0.4,
+      "n": 230
+    },
+    "Clipped AdaDetectGPT (Li, Chakraborty & Tewari 2026)": {
+      "mean": 0.00917687404747655,
+      "max": 0.03133903133903134,
+      "share": 0.4,
+      "n": 230
+    }
+  },
+  "arm_b_all_reps.csv": {
+    "V0 Fast-DetectGPT (analytic, full passage)": {
+      "mean": 0.009479211852934393,
+      "max": 0.053824362606232294,
+      "share": 0.42613636363636365,
+      "n": 880
+    },
+    "V1 AdaDetectGPT (released code)": {
+      "mean": 0.009638285933711301,
+      "max": 0.045454545454545456,
+      "share": 0.4022727272727273,
+      "n": 880
+    },
+    "V9 change-point mixture, V4 witness": {
+      "mean": 0.009163557056028152,
+      "max": 0.031473533619456366,
+      "share": 0.3965909090909091,
+      "n": 880
+    },
+    "V13 change-point LR, estimated drifts": {
+      "mean": 0.009228018703763647,
+      "max": 0.0339943342776204,
+      "share": 0.3965909090909091,
+      "n": 880
+    },
+    "CUSUM-max change-point test (Li et al. 2026), V4 witness": {
+      "mean": 0.008479603898756075,
+      "max": 0.03597122302158273,
+      "share": 0.2943181818181818,
+      "n": 880
+    },
+    "CUSUM-max, drift form (Gaussian GLR), V4 witness": {
+      "mean": 0.009199221460345554,
+      "max": 0.04066985645933014,
+      "share": 0.375,
+      "n": 880
+    },
+    "Max-suffix scan, V4 witness": {
+      "mean": 0.009321193663792783,
+      "max": 0.03125,
+      "share": 0.40454545454545454,
+      "n": 880
+    },
+    "Clipped AdaDetectGPT (Li, Chakraborty & Tewari 2026)": {
+      "mean": 0.00910762523148567,
+      "max": 0.03836930455635491,
+      "share": 0.3568181818181818,
+      "n": 880
+    }
+  },
+  "arm_a_binoculars_all_reps.csv": {
+    "V9 change-point mixture, V4 witness": {
+      "mean": 0.00932715014793055,
+      "max": 0.027122641509433963,
+      "share": 0.4125,
+      "n": 80
+    },
+    "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+      "mean": 0.009292407985776512,
+      "max": 0.023980815347721823,
+      "share": 0.4,
+      "n": 80
+    }
+  },
+  "arm_b_binoculars_all_reps.csv": {
+    "V9 change-point mixture, V4 witness": {
+      "mean": 0.009163557056028152,
+      "max": 0.031473533619456366,
+      "share": 0.3965909090909091,
+      "n": 880
+    },
+    "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+      "mean": 0.009180124833679446,
+      "max": 0.0423728813559322,
+      "share": 0.3965909090909091,
+      "n": 880
+    }
+  },
+  "s2mix": {
+    "V0 Fast-DetectGPT (analytic, full passage)": {
+      "mean": 0.009345825397748612,
+      "max": 0.017959183673469388,
+      "share": 0.43333333333333335,
+      "n": 60
+    },
+    "FS suffix-scanned Fast-DetectGPT": {
+      "mean": 0.0094552854822934,
+      "max": 0.0192,
+      "share": 0.4,
+      "n": 60
+    },
+    "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+      "mean": 0.010105861811340813,
+      "max": 0.0236734693877551,
+      "share": 0.48333333333333334,
+      "n": 60
+    },
+    "BS suffix-scanned Binoculars": {
+      "mean": 0.009675505921860155,
+      "max": 0.017614091273018415,
+      "share": 0.4166666666666667,
+      "n": 60
+    },
+    "V9 change-point mixture, V4 witness": {
+      "mean": 0.0103413354093242,
+      "max": 0.0224,
+      "share": 0.55,
+      "n": 60
+    },
+    "V1 AdaDetectGPT (released code)": {
+      "mean": 0.01014234183553208,
+      "max": 0.0216,
+      "share": 0.5,
+      "n": 60
+    },
+    "Max-suffix scan, V4 witness": {
+      "mean": 0.010180081596148475,
+      "max": 0.017614091273018415,
+      "share": 0.5333333333333333,
+      "n": 60
+    }
+  },
+  "s2full": {
+    "V0 Fast-DetectGPT (analytic, full passage)": {
+      "mean": 0.009345825397748612,
+      "max": 0.017959183673469388,
+      "share": 0.43333333333333335,
+      "n": 60
+    },
+    "FS suffix-scanned Fast-DetectGPT": {
+      "mean": 0.0094552854822934,
+      "max": 0.0192,
+      "share": 0.4,
+      "n": 60
+    },
+    "Binoculars (Falcon-7B / Falcon-7B-Instruct, 8-bit)": {
+      "mean": 0.010105861811340813,
+      "max": 0.0236734693877551,
+      "share": 0.48333333333333334,
+      "n": 60
+    },
+    "BS suffix-scanned Binoculars": {
+      "mean": 0.009675505921860155,
+      "max": 0.017614091273018415,
+      "share": 0.4166666666666667,
+      "n": 60
+    },
+    "V9 change-point mixture, V4 witness": {
+      "mean": 0.010245518197058155,
+      "max": 0.0208,
+      "share": 0.5,
+      "n": 60
+    },
+    "V1 AdaDetectGPT (released code)": {
+      "mean": 0.00989837138497177,
+      "max": 0.02401921537229784,
+      "share": 0.4,
+      "n": 60
+    },
+    "Max-suffix scan, V4 witness": {
+      "mean": 0.010161821151731344,
+      "max": 0.016,
+      "share": 0.5333333333333333,
+      "n": 60
+    }
+  }
+}
