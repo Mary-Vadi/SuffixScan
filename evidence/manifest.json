@@ -11,7 +11,7 @@
   "scipy": "1.16.3",
   "cpus": 12,
   "ram_gb": 56.9
- },
+ }, 
  "locked9": {
   "cross": {
    "identity/whole": "V0 Fast-DetectGPT (analytic, full passage)",
