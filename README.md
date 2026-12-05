@@ -3,7 +3,7 @@
 Research code for **SuffixScan: Detecting AI-Written Endings in Human Text**.
 
 SuffixScan scores overlapping document endings and combines their evidence into a document score. The experiments study mixed text with a human opening and a model-generated continuation, and separately evaluate fully generated text from held-out generators. The main continuation experiments assume access to the generating model for token scoring. Mixed-text transfer to unknown generators was not evaluated.
-
+ 
 ## Contents
 
 - `notebooks/study1.ipynb`: Study 1 generation, scoring and evaluation (original Step 7).
