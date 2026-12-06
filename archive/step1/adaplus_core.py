@@ -3,7 +3,7 @@ tail-aware witness estimators, all operating on per-passage sufficient statistic
 
 Notation (one passage, tokens t = 1..L, scoring log-probs lp_t(v), reference probs q_t(v)):
     z_t   = max(lp_t(x_t), START)                     observed log-prob (clamped as in the official code)
-    phi   = B-spline basis on [START, END] (official config: 7 quadratic bases, uniform knots)
+    phi   = B-spline basis on [START, END] (official config: 7 quadratic bases, uniform knots) 
     m_t   = E_{v~q_t} phi(max(lp_t(v), START))         d-vector
     C_t   = Cov_{v~q_t} phi(.)                         d x d
 For a witness w = phi' beta the AdaDetectGPT / Fast-DetectGPT-type statistic is
