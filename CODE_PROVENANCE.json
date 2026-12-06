@@ -6,7 +6,7 @@
   },
   "shared_library_sha256": "0d792943491ff710614916540029090c2d680b9f9ed6ace115786c208bbbb967",
   "modules": [
-    {
+    { 
       "notebook": "notebooks/component_analysis.ipynb",
       "module": "archive/component_analysis/adaplus_core.py",
       "sha256": "68c84eec49b92268f9d9c2d64d6c70c080a11c22e6e515bc67397da1184bf223"
