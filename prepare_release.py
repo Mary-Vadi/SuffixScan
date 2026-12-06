@@ -6,7 +6,7 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parent
- 
+   
 def repair_text(s):
     try:
         return s.encode('latin1').decode('utf8')
