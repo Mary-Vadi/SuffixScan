@@ -5,7 +5,7 @@
     "main_code_hashes_match": true
   },
   "shared_library_sha256": "0d792943491ff710614916540029090c2d680b9f9ed6ace115786c208bbbb967",
-  "modules": [
+  "modules": [ 
     { 
       "notebook": "notebooks/component_analysis.ipynb",
       "module": "archive/component_analysis/adaplus_core.py",
